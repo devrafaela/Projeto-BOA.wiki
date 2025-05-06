@@ -1,4 +1,4 @@
-# 👥 Equipe
+# 👥 Team
 
 | Nome | Função |
 |------|--------|
