@@ -6,6 +6,29 @@ Bem-vindo ao repositório oficial do **B.O.A. (Busca e Ordenação Animada)**, u
 
 ---
 
+# 🎯 Objetivo do Projeto
+
+O **objetivo principal** do B.O.A. é promover o ensino de algoritmos de ordenação por meio de uma experiência divertida, pedagógica e interativa. Unindo teoria com prática gamificada, o jogo torna a lógica mais visual, intuitiva e engajante para quem está dando os primeiros passos em programação.
+
+Além de apresentar o conteúdo de forma clara, o jogo estimula o raciocínio lógico, o pensamento computacional e o aprendizado por tentativa e erro.
+
+---
+
+# 👥 Time de Desenvolvimento
+
+| Nome                              | Função no Projeto         | Papel Acadêmico        |
+|-----------------------------------|--------------------------|-----------------------|
+| **Gidevaldo Novais dos Santos**   | Product Owner            | Professor de Software Educativo no Curso        |
+| **Rafaela Pereira Santos**        | Scrum Master / UX/UI     | Graduanda em Ciência da Computação UESB     |
+| **Camille Rodrigues Costa**       | UX/UI                    | Graduanda em Ciência da Computação UESB     |
+| **Cleiton Galvão Santana**        | Back-end                 | Graduando em Ciência da Computação UESB     |
+| **Larissa Ribeiro Firminio**      | Back-end                 | Graduanda em Ciência da Computação UESB     |
+| **Álisson Natan dos Anjos Pinheiro** | Back-end             | Graduando em Ciência da Computação UESB     |
+| **Samanta Souza Barros**          | Front-end                | Graduanda em Ciência da Computação UESB     |
+| **Sanley Pires Ferreira**         | QA                       | Graduando em Ciência da Computação UESB     |
+
+---
+
 # 📁 Estrutura do Repositório
 
 ```bash
@@ -54,29 +77,6 @@ O B.O.A. segue a arquitetura **MVC (Model-View-Controller)**:
 - **View**: componentes visuais e lógicas do jogo desenvolvidas em Angular  
 - **Controller**: endpoints REST para interações entre frontend e backend  
 - **Service**: lógica de negócio como sistema de progresso e validações de fase  
-
----
-
-# 🎯 Objetivo do Projeto
-
-O **objetivo principal** do B.O.A. é promover o ensino de algoritmos de ordenação por meio de uma experiência divertida, pedagógica e interativa. Unindo teoria com prática gamificada, o jogo torna a lógica mais visual, intuitiva e engajante para quem está dando os primeiros passos em programação.
-
-Além de apresentar o conteúdo de forma clara, o jogo estimula o raciocínio lógico, o pensamento computacional e o aprendizado por tentativa e erro.
-
----
-
-# 👥 Time de Desenvolvimento
-
-| Nome                              | Função no Projeto         | Papel Acadêmico        |
-|-----------------------------------|--------------------------|-----------------------|
-| **Gidevaldo Novais dos Santos**   | Product Owner            | Professor UESB        |
-| **Rafaela Pereira Santos**        | Scrum Master / UX/UI     | Graduanda CC UESB     |
-| **Camille Rodrigues Costa**       | UX/UI                    | Graduanda CC UESB     |
-| **Cleiton Galvão Santana**        | Back-end                 | Graduando CC UESB     |
-| **Larissa Ribeiro Firminio**      | Back-end                 | Graduanda CC UESB     |
-| **Álisson Natan dos Anjos Pinheiro** | Back-end             | Graduando CC UESB     |
-| **Samanta Souza Barros**          | Front-end                | Graduanda CC UESB     |
-| **Sanley Pires Ferreira**         | QA                       | Graduando CC UESB     |
 
 ---
 
