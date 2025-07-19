@@ -60,12 +60,12 @@ boa/
 
 # 🗺️ Roadmap das Sprints
 
-- **Sprint 0**: Alinhamento da equipe, definição de papéis, requisitos e backlog inicial. Estabelecimento da arquitetura e planejamento das próximas etapas, incluindo estratégias de testes e qualidade.
+- **Sprint 0**: Alinhamento da equipe, definição de papéis, requisitos e backlog inicial. Estabelecimento da arquitetura e planejamento das próximas etapas, incluindo estratégias de testes e qualidade
 - **Sprint 1 (24/04 à 01/05)**: Cadastro/Login, interfaces iniciais, estruturação do repositório  
 - **Sprint 2 (01/05 à 15/05)**: Protótipos UX/UI dos níveis, progresso e tela inicial  
 - **Sprint 3 (15/05 à 29/05)**: Protótipo validado do Nível 1, tela interativa iniciada, backend da fase  
 - **Sprint 4 (29/05 à 12/06)**: Integração da jogabilidade com o backend, sistema de progresso  
-- **Sprint 5 (12/06 à 03/07)**: Correções visuais, testes do Nível 1, documentação final, preparação para apresentação  
+- **Sprint 5 (12/06 à ~03/07~ 18/07)**: Finalização do Nível 1 como entrega funcional, com integração completa, telas de tutorial e conclusão implementadas, correções visuais, testes manuais realizados e documentação atualizada para a apresentação
 
 ---
 
